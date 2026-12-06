@@ -7,6 +7,7 @@
     "start": "docusaurus start",
     "build": "docusaurus build && node scripts/copy-static-and-redirects.js",
     "postbuild": "node scripts/copy-static-and-redirects.js",
+    "deploy": "node deploy.js",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
