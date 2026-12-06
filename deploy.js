@@ -15,7 +15,16 @@ const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = path.join(__dirname, '..');
+/** Resolve the repo root regardless of where the script is invoked from. */
+function resolveRoot() {
+  for (const dir of [process.cwd(), path.dirname(__dirname)]) {
+    if (fs.existsSync(path.join(dir, 'docusaurus.config.js'))) return dir;
+  }
+  console.error('Cannot locate repo root (docusaurus.config.js not found)');
+  process.exit(1);
+}
+
+const ROOT = resolveRoot();
 
 function sh(cmd, opts = {}) {
   console.log(`$ ${cmd}`);
@@ -23,8 +32,9 @@ function sh(cmd, opts = {}) {
 }
 
 function main() {
-  // 1. Build
-  sh('npm run build');
+  // 1. Build (use local binaries directly to avoid npm env quirks)
+  sh('node node_modules/.bin/docusaurus build');
+  sh('node scripts/copy-static-and-redirects.js');
 
   // 2. Clean repo root of previously published site files, keep sources
   const keepTopLevel = new Set([

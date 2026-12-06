@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://www.rosariagiorgi.com/blog</id>
+    <title>Rosaria Giorgi Blog</title>
+    <updated>2026-04-28T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://www.rosariagiorgi.com/blog"/>
+    <subtitle>Rosaria Giorgi Blog</subtitle>
+    <icon>https://www.rosariagiorgi.com/img/RG.svg</icon>
+    <entry>
+        <title type="html"><![CDATA[The Less Unkind: The story behind the title]]></title>
+        <id>https://www.rosariagiorgi.com/blog/the-painting-that-refused-to-stay-lost</id>
+        <link href="https://www.rosariagiorgi.com/blog/the-painting-that-refused-to-stay-lost"/>
+        <updated>2026-04-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Nativity — Caravaggio]]></summary>
+        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="The Nativity — Caravaggio" src="https://www.rosariagiorgi.com/assets/images/Nativity-1-sq-51bae9320571c5cfdfab83b2042d64de.jpg" width="1200" height="1200" class="img_ev3q"></p>
+<p>In 1969, two men walked into the Oratory of San Lorenzo in Palermo and cut
+Caravaggio's <em>Nativity with St. Francis and St. Lawrence</em> from its frame. It
+has never been seen again.</p>
+<p>Somewhere between that theft and a stolen copy of Galileo's <em>Sidereus
+Nuncius</em>, Pico — a young scholar with an almost pathological eye for language
+and the book's protagonist — stumbles into a conspiracy that has been sleeping
+for twenty-five years.</p>
+<p>Pico is not a detective. She never sets out to hunt anyone down. She simply
+applies her gift for languages to the clues, reading them like a text —
+patiently, syllable by syllable.</p>
+<p>There is a moment in the book — driving back from an auction in Malmö — where
+another central character, the antique dealer Antonio Bartram, can't stop
+talking about the missing painting. Antonio also keeps a more complicated past
+than most: a Catholic priest who has not made peace with his share of secrets.
+He says:</p>
+<p><em>'If by some cosmic accident I were to meet him, I would ask about St Joseph's
+hair and attire. …why did you paint baby Jesus lying on some scattered hay,
+and Mary dishevelled, portrayed just right after breastfeeding — incidentally,
+so revolutionary! — and still exhausted from the pains of labour, while St
+Joseph looks so strapping and neat with his bleached-blond crew cut, the
+acid-green jacket and the impossibly skin-tight hose?'</em></p>
+<p>For all its radiance, the Nativity keeps circling the one question no one in
+the book dares answer: what is a masterpiece worth, weighed against a life.</p>
+<p>Whatever one decides, the book offers a promise: that even the hardest choices
+grow, in time, a little <strong>less unkind</strong>.</p>]]></content>
+        <author>
+            <name>Rosaria Giorgi</name>
+            <uri>https://www.rosariagiorgi.com</uri>
+        </author>
+        <category label="the-less-unkind" term="the-less-unkind"/>
+        <category label="caravaggio" term="caravaggio"/>
+        <category label="writing" term="writing"/>
+    </entry>
+</feed>
