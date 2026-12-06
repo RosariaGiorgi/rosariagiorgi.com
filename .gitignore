@@ -1,0 +1,8 @@
+# .gitignore
+node_modules/
+.docusaurus/
+build/
+.tmp/
+*.log
+.DS_Store
+.cache/

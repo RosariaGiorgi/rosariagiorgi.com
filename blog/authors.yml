@@ -1,0 +1,9 @@
+rosaria:
+  name: Rosaria Giorgi
+  title: Mystery Writer
+  url: https://www.rosariagiorgi.com
+  image_url: /assets/images/RosariaGiorgi-sq.jpg
+  page: true
+  socials:
+    instagram: rosaria.giorgi
+    bluesky: rosariagiorgi.com
