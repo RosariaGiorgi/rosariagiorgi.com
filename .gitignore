@@ -6,3 +6,11 @@ build/
 *.log
 .DS_Store
 .cache/
+# legacy static site (superseded by Docusaurus build output at repo root)
+/about/
+/assets/
+/contact/
+/thelessunkind/
+/index.html
+/favicon.ico
+robots.txt
