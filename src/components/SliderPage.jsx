@@ -40,15 +40,15 @@ export default function SliderPage({ title, description, ogImage, slides }) {
                   </a>
                 </li>
                 <li className="nav-item">
-                  <a href="/blog">
-                    <span className="ms-btn">Blog</span>
-                    <span className="nav-item__label">Notes &amp; news</span>
-                  </a>
-                </li>
-                <li className="nav-item">
                   <a href="/books">
                     <span className="ms-btn">Books</span>
                     <span className="nav-item__label">The Less Unkind</span>
+                  </a>
+                </li>
+                <li className="nav-item">
+                  <a href="/blog">
+                    <span className="ms-btn">Blog</span>
+                    <span className="nav-item__label">Notes &amp; news</span>
                   </a>
                 </li>
                 <li className="nav-item">

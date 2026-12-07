@@ -7,7 +7,7 @@ date: 2026-04-28
 image: /assets/images/Nativity-1-sq.jpg
 ---
 
-![The Nativity — Caravaggio](/assets/images/Nativity-1-sq.jpg)
+![The Nativity — Caravaggio](/assets/images/Nativity.jpg)
 
 In 1969, two men walked into the Oratory of San Lorenzo in Palermo and cut
 Caravaggio's *Nativity with St. Francis and St. Lawrence* from its frame. It

@@ -3,8 +3,8 @@ import Link from '@docusaurus/Link';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Home', sub: 'Back to home page' },
-  { to: '/blog', label: 'Blog', sub: 'Notes & news' },
   { to: '/books', label: 'Books', sub: 'The Less Unkind' },
+  { to: '/blog', label: 'Blog', sub: 'Notes & news' },
   { to: '/about', label: 'About', sub: 'A bit about me' },
   { to: '/contact', label: 'Contact', sub: 'Get in touch' },
 ];
