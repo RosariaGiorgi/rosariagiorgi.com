@@ -1015,10 +1015,17 @@ html:has(.rg-site) .main-wrapper {
   width: 100%;
 }
 
-/* Blog pages: white background */
-html:has(.blog-wrapper) body,
-html:has(.blog-wrapper) {
-  background: #fff;
+/* Blog pages: paper background
+   NB: `blog-wrapper` is a class on <html> itself (set by Docusaurus), so the
+   selector is `html.blog-wrapper` — a `:has()` descendant match never fires. */
+html.blog-wrapper,
+html.blog-wrapper body {
+  background-color: #f4ecd8;
+  background-image: url('/assets/images/paper-background.jpg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
 }
 
 /* Docusaurus defaults the original design does not set */
@@ -1036,7 +1043,7 @@ html:has(.blog-wrapper) {
  * ======================================================= */
 
 .blog-wrapper {
-  background: #fff;
+  background: transparent;
   min-height: 100dvh;
   /* clear the fixed 64px light header */
   padding-top: calc(64px + 2em);
@@ -1049,8 +1056,10 @@ html:has(.blog-wrapper) {
   left: 0;
   right: 0;
   height: 64px;
-  background: #fff;
+  background: rgba(246, 236, 218, 0.92);
   color: #151515;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 .ms-header--light .ms-nav {
   align-items: center;
