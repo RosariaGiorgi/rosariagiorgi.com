@@ -50,8 +50,20 @@ gets in the way. Spoiler alert: it is not my cat.
 
 ## Listen, and get the book
 
-You can hear the whole conversation on *Writer's Routine*. [Listen to the episode
-here](https://shows.acast.com/writersroutine/episodes/rosaria-giorgi-author-of-the-less-unkind-thriller-writer-dis)
+You can hear the whole conversation right here:
+
+<iframe
+  title="Writer's Routine — Rosaria Giorgi"
+  src="https://embed.acast.com/$/8dbb4cae-1b0e-4001-b986-bd956560c6b9/rosaria-giorgi-author-of-the-less-unkind-thriller-writer-dis?"
+  style={{ borderRadius: '12px', border: 'none' }}
+  height="192px"
+  width="100%"
+  scrolling="no"
+  allow="clipboard-write"
+/>
+
+Or [listen to the episode on Acast](https://shows.acast.com/writersroutine/episodes/rosaria-giorgi-author-of-the-less-unkind-thriller-writer-dis)
+if the player does not load.
 
 And if you would like to read the book, you can get a copy at
 [uk.bookshop.org/shop/writersroutine](https://uk.bookshop.org/shop/writersroutine).
