@@ -1017,15 +1017,24 @@ html:has(.rg-site) .main-wrapper {
 
 /* Blog pages: paper background
    NB: `blog-wrapper` is a class on <html> itself (set by Docusaurus), so the
-   selector is `html.blog-wrapper` — a `:has()` descendant match never fires. */
-html.blog-wrapper,
-html.blog-wrapper body {
+   selector is `html.blog-wrapper` — a `:has()` descendant match never fires.
+   The /books collection shares `blog-wrapper` but carries `plugin-id-books`;
+   it is excluded here so it keeps a plain white background. */
+html.blog-wrapper:not(.plugin-id-books),
+html.blog-wrapper:not(.plugin-id-books) body {
   background-color: #f4ecd8;
   background-image: url('/assets/images/paper-background.jpg');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
   background-attachment: fixed;
+}
+
+/* Books pages: plain white, no texture */
+html.plugin-id-books,
+html.plugin-id-books body {
+  background-color: #fff;
+  background-image: none;
 }
 
 /* Docusaurus defaults the original design does not set */
@@ -1060,6 +1069,13 @@ html.blog-wrapper body {
   color: #151515;
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
+}
+
+/* Books pages keep the original solid white header */
+html.plugin-id-books .ms-header--light {
+  background: #fff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 .ms-header--light .ms-nav {
   align-items: center;
