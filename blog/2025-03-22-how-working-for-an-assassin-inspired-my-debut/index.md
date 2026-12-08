@@ -65,8 +65,5 @@ You can hear the whole conversation right here:
 Or [listen to the episode on Acast](https://shows.acast.com/writersroutine/episodes/rosaria-giorgi-author-of-the-less-unkind-thriller-writer-dis)
 if the player does not load.
 
-And if you would like to read the book, you can get a copy at
-[uk.bookshop.org/shop/writersroutine](https://uk.bookshop.org/shop/writersroutine).
-
 *Questions, events or interviews? [Write to
 me](mailto:info@rosariagiorgi.com).*
