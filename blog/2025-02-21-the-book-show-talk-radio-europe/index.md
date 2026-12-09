@@ -4,7 +4,7 @@ title: "The Book Show: art, crime and the Umbrella Assassin"
 authors: rosaria
 tags: [the-less-unkind, podcast, radio, writing]
 date: 2025-02-21
-image: /assets/images/BookShow-sq.jpg
+image: /assets/images/BookShow.jpg
 ---
 
 ![The Book Show with Hannah Murray on Talk Radio Europe — Rosaria Giorgi, The Less Unkind](/assets/images/BookShow.jpg)
