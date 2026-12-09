@@ -3,7 +3,7 @@ slug: the-book-show-talk-radio-europe
 title: "The Book Show: art, crime and the Umbrella Assassin"
 authors: rosaria
 tags: [the-less-unkind, podcast, radio, writing]
-date: 2026-12-09
+date: 2025-02-21
 image: /assets/images/BookShow-sq.jpg
 ---
 
