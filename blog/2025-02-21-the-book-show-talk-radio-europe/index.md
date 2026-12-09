@@ -7,6 +7,8 @@ date: 2025-02-21
 image: /assets/images/BookShow.jpg
 ---
 
+import InstagramEmbed from '@site/src/components/InstagramEmbed';
+
 ![The Book Show with Hannah Murray on Talk Radio Europe — Rosaria Giorgi, The Less Unkind](/assets/images/BookShow.jpg)
 
 I was a guest on **The Book Show** with Hannah Murray on **Talk Radio Europe** —
@@ -30,7 +32,10 @@ stream the episode, or follow along on Instagram at
 [@talk_radio_europe](https://www.instagram.com/talk_radio_europe/) and
 [@radiohannah](https://www.instagram.com/radiohannah/).
 
-Or see [the post on Instagram](https://www.instagram.com/p/DGVnfB7to3B/).
+<InstagramEmbed
+  url="https://www.instagram.com/reel/DGVnfB7to3B/"
+  captioned
+/>
 
 _Thank you to Hannah for the questions, and to everyone who has written to me
 since. Questions, events or interviews?
