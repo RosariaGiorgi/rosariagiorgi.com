@@ -7,7 +7,7 @@ date: 2025-02-21
 image: /assets/images/BookShow-sq.jpg
 ---
 
-![Rosaria Giorgi on The Book Show, Talk Radio Europe](/assets/images/BookShow.jpg)
+![The Book Show with Hannah Murray on Talk Radio Europe — Rosaria Giorgi, The Less Unkind](/assets/images/BookShow.jpg)
 
 I was a guest on **The Book Show** with Hannah Murray on **Talk Radio Europe** —
 talking all things *The Less Unkind*, from my time working for the real-life
