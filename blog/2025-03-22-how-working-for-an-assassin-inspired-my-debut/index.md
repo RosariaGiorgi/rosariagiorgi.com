@@ -2,7 +2,7 @@
 slug: how-working-for-an-assassin-inspired-my-debut
 title: "How working for an assassin inspired my debut"
 authors: rosaria
-tags: [the-less-unkind, writing, podcast]
+tags: [the-less-unkind, writing, podcast, interview, creative-process, denmark]
 date: 2025-03-22
 image: /assets/images/WritersRoutine-show-cover.jpg
 ---

@@ -2,7 +2,7 @@
 slug: the-painting-that-refused-to-stay-lost
 title: "The Less Unkind: The story behind the title"
 authors: rosaria
-tags: [the-less-unkind, caravaggio, writing]
+tags: [the-less-unkind, caravaggio, writing, art, art-theft]
 date: 2026-04-28
 image: /assets/images/Nativity-1-sq.jpg
 ---

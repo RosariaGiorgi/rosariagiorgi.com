@@ -2,7 +2,7 @@
 slug: book-review-perspectives
 title: "Book Review: Perspective(s) by Laurent Binet"
 authors: rosaria
-tags: [books, review]
+tags: [books, review, art, renaissance, murder-mystery, translation, history]
 date: 2026-05-01
 image: ./books-perspectives.jpg
 ---

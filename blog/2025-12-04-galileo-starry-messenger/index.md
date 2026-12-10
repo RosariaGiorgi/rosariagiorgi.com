@@ -2,7 +2,7 @@
 slug: galileos-starry-messenger
 title: "Galileo's Starry Messenger. A book that changed everything"
 authors: rosaria
-tags: [the-less-unkind, galileo, science, writing]
+tags: [the-less-unkind, galileo, science, writing, astronomy, history, rare-books]
 date: 2025-12-04
 image: /assets/images/Sidereus-1.jpg
 ---
