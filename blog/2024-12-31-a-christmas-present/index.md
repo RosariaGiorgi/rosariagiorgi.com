@@ -8,7 +8,7 @@ draft: true
 image: ./crime-time-fm.jpg
 ---
 
-![The Less Unkind — cover](./crime-time-fm.jpg)
+![Crime Time FM — The Review Show, December 24, 2024](./crime-time-fm.jpg)
 
 Some gifts arrive wrapped in paper. Mine arrived in a podcast episode. 😆
 
@@ -23,9 +23,9 @@ weeks ahead of its January 28, 2025 publication date.
 For a debut author, there is something magical about hearing your book mentioned
 alongside writers you've read and admired for years — names like Jussi
 Adler-Olsen, Jørn Lier Horst and Marion Todd, among other well-established voices
-in crime fiction. Having it included in the season's roundup of "what's hot in
-crime fiction" called "a fun ... read" on top of that, is the
-exact kind of moment a first-time novelist holds onto.
+in crime fiction. Hearing it included in the season's roundup of "what's hot in
+crime fiction," and called "a fun ... read" on top of that, is the exact kind of
+moment a first-time novelist holds onto.
 
 ## Listen
 
