@@ -4,7 +4,6 @@ title: "A Christmas Present: The Less Unkind Gets Its First Public Feature"
 authors: rosaria
 tags: [the-less-unkind, podcast, radio, crime, writing, book-news]
 date: 2024-12-31
-draft: true
 image: ./crime-time-fm.jpg
 ---
 
@@ -34,7 +33,7 @@ moment a first-time novelist holds onto.
   frameBorder="0"
   height="160"
   width="640"
-  style="width:100%;max-width:640px;overflow:hidden;border-radius:12px;"
+  style={{ width: '100%', maxWidth: '640px', overflow: 'hidden', borderRadius: '12px' }}
   sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
   src="https://embed.podcasts.apple.com/us/podcast/the-review-show-december-24/id1556906895?i=1000682026380"
 ></iframe>
