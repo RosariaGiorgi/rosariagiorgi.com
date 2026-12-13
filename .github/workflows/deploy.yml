@@ -1,5 +1,16 @@
 name: Deploy to GitHub Pages
 
+# IMPORTANT - one repo setting is required for this workflow to be the
+# thing that actually serves rosariagiorgi.com:
+#
+#   Settings -> Pages -> Build and deployment -> Source = "GitHub Actions"
+#
+# If that is ever left on "Deploy from a branch" (master / root), GitHub also
+# runs its own Jekyll build of the repo root. That build has no index.html, so
+# it silently wins and the live site 404s even though this workflow is green.
+# The "assert-pages-source" job and the "verify-live-site" step below turn that
+# failure mode into a loud red X with a pointer to the setting.
+
 on:
   push:
     branches: [master]
@@ -15,22 +26,56 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Attempts to force Pages source = GitHub Actions so the setting self-heals.
+  # GITHUB_TOKEN cannot change Pages settings, so this only works if the
+  # optional PAGES_TOKEN secret (fine-grained PAT with "Pages: write" and
+  # "Administration: write") is configured. Failure is non-fatal.
+  assert-pages-source:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Force Pages build_type = workflow
+        env:
+          GH_TOKEN: ${{ secrets.PAGES_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "No PAGES_TOKEN secret set - skipping automatic repair."
+            echo "Confirm manually: Settings -> Pages -> Source = GitHub Actions"
+            exit 0
+          fi
+          api="https://api.github.com/repos/${GITHUB_REPOSITORY}/pages"
+          hdr=(-H "Authorization: Bearer ${GH_TOKEN}"
+               -H "Accept: application/vnd.github+json"
+               -H "X-GitHub-Api-Version: 2022-11-28")
+          echo "Current Pages configuration:"
+          curl -sS "${hdr[@]}" "$api" || true
+          echo "Setting build_type=workflow..."
+          curl -sS -X PUT "${hdr[@]}" "$api" -d '{"build_type":"workflow"}'
+          echo
+          echo "Done."
+
   build:
+    needs: assert-pages-source
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
       - name: Install dependencies
         run: npm ci
       - name: Build site
         run: npm run build
+      - name: Sanity-check build output
+        run: |
+          test -f build/index.html || { echo "::error::build/index.html missing"; exit 1; }
+          test -f build/blog.html || test -d build/blog || { echo "::error::blog output missing"; exit 1; }
+      - uses: actions/configure-pages@v5
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: build
 
@@ -44,3 +89,22 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify the live site serves this build
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set +e
+          echo "Verifying $PAGE_URL"
+          for i in $(seq 1 20); do
+            code=$(curl -sS -o /dev/null -w '%{http_code}' "$PAGE_URL")
+            echo "attempt $i: HTTP $code"
+            if [ "$code" = "200" ]; then
+              echo "OK - site root is live."
+              exit 0
+            fi
+            sleep 6
+          done
+          echo "::error::Site root did not return HTTP 200 after deploy."
+          echo "::error::GitHub Pages is not serving this artifact. Set:"
+          echo "::error::Settings -> Pages -> Build and deployment -> Source = GitHub Actions"
+          exit 1
