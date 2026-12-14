@@ -8,9 +8,7 @@ hide_table_of_contents: false
 date: 2025-01-28
 ---
 
-import BookCover from '@site/src/components/BookCover';
-
-<BookCover src="/assets/images/TheLessUnkind-Cover.jpg" alt="The Less Unkind — cover" />
+![The Less Unkind — cover](/assets/images/TheLessUnkind-Cover.jpg)
 
 An intellectually challenging mystery which covers themes of art, book
 forgery, history, astronomy, and the power of language. A gripping tale of

@@ -1179,13 +1179,63 @@ html.plugin-id-books .ms-header--light {
   color: var(--rg-red);
 }
 
-.blog-wrapper {
-  --ifm-font-color-base: #151515;
-  --ifm-heading-color: #151515;
+/* Blog text colour: pure black on the light paper background.
+   `blog-wrapper` is set on <html> for post/list/tag/author pages; the archive
+   page only gets `plugin-blog`, so match both. */
+.blog-wrapper,
+.plugin-blog {
+  --ifm-font-color-base: #000;
+  --ifm-heading-color: #000;
+  --ifm-color-content: #000;
+  --ifm-color-content-secondary: #000;
   --ifm-link-color: var(--rg-red);
   --ifm-primary: var(--rg-red);
   --ifm-footer-background-color: #151515;
   --ifm-footer-color-base: #fff;
+}
+
+html.blog-wrapper body,
+html.plugin-blog body,
+.blog-wrapper main,
+.blog-wrapper article,
+.blog-wrapper article p,
+.blog-wrapper .markdown,
+.blog-wrapper .markdown p,
+.blog-wrapper .markdown li,
+.plugin-blog main,
+.plugin-blog article,
+.plugin-blog article p,
+.plugin-blog .markdown,
+.plugin-blog .markdown p,
+.plugin-blog .markdown li {
+  color: #000;
+}
+
+.blog-wrapper h1,
+.blog-wrapper h2,
+.blog-wrapper h3,
+.blog-wrapper h4,
+.blog-wrapper h5,
+.blog-wrapper h6,
+.blog-wrapper .markdown h1,
+.blog-wrapper .markdown h2,
+.blog-wrapper .markdown h3,
+.blog-wrapper .markdown h4,
+.blog-wrapper .markdown h5,
+.blog-wrapper .markdown h6,
+.plugin-blog h1,
+.plugin-blog h2,
+.plugin-blog h3,
+.plugin-blog h4,
+.plugin-blog h5,
+.plugin-blog h6,
+.plugin-blog .markdown h1,
+.plugin-blog .markdown h2,
+.plugin-blog .markdown h3,
+.plugin-blog .markdown h4,
+.plugin-blog .markdown h5,
+.plugin-blog .markdown h6 {
+  color: #000;
 }
 
 .blog-wrapper .pagination-nav__link {
@@ -1203,7 +1253,7 @@ html.plugin-id-books .ms-header--light {
 }
 
 .blog-wrapper article h2 a {
-  color: #151515;
+  color: #000;
   font-weight: 600;
   display: inline-block;
 }
