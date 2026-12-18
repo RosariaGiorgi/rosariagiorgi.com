@@ -1184,6 +1184,8 @@ html.plugin-id-books .ms-header--light {
    page only gets `plugin-blog`, so match both. */
 .blog-wrapper,
 .plugin-blog {
+  /* Slightly larger reading size for blog content (Infima default is 16px) */
+  --ifm-font-size-base: 18px;
   --ifm-font-color-base: #000;
   --ifm-heading-color: #000;
   --ifm-color-content: #000;
